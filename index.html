@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+
+  <meta name="theme-color" content="#080817">
+  <meta name="description" content="Color Dash - Neon arcade challenge">
+
+  <title>COLOR DASH</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main id="app">
+
+    <!-- Game Header -->
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        COLOR<span>DASH</span>
+      </div>
+      </div>
+
+      <div class="best-box">
+        BEST
+        <strong id="bestScore">0</strong>
+      </div>
+    </header>
+
+    <!-- Score -->
+    <section class="score-panel">
+      <div class="score-label">YOUR SCORE</div>
+      <div id="score">0</div>
+    </section>
+
+    <!-- Game Canvas -->
+    <section id="game-area">
+      <canvas id="gameCanvas"></canvas>
+
+      <!-- Start Screen -->
+      <div class="overlay" id="startScreen">
+        <div class="game-logo">COLOR<br><span>DASH</span></div>
+
+        <p class="tagline">MATCH THE COLORS. SURVIVE.</p>
+
+        <div class="instruction">
+          <div class="instruction-icon">◉</div>
+          <p>TAP TO SWITCH COLORS</p>
+        </div>
+
+        <button id="startButton" class="main-button">
+          START GAME
+          <span>➜</span>
+        </button>
+
+        <p class="small-text">HOW LONG CAN YOU SURVIVE?</p>
+      </div>
+
+      <!-- Game Over Screen -->
+      <div class="overlay hidden" id="gameOverScreen">
+        <div class="game-over-title">GAME OVER</div>
+
+        <p class="result-label">YOUR SCORE</p>
+        <div id="finalScore" class="final-score">0</div>
+
+        <p id="bestMessage" class="best-message">
+          KEEP TRYING!
+        </p>
+
+        <button id="restartButton" class="main-button">
+          PLAY AGAIN
+          <span>↻</span>
+        </button>
+      </div>
+
+    </section>
+
+    <!-- Bottom Controls -->
+    <footer class="bottom-bar">
+      <div class="control-hint">
+        <span class="pulse-dot"></span>
+        TAP ANYWHERE TO SWITCH
+      </div>
+
+      <div class="version">VERSION 1.0</div>
+    </footer>
+
+  </main>
+
+  <script src="game.js"></script>
+
+</body>
+</html>
